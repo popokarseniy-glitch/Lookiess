@@ -27,7 +27,7 @@ public class SecondFragment extends Fragment {
             @Override
             public void onClick(View v) {
                 // Переход на первый фрагмент
-                Navigation.findNavController(v).navigate(R.id.action_SecondFragment_to_FirstFragment);
+                Navigation.findNavController(v).navigate(R.id.action_secondFragment_to_firstFragment2);
             }
         });
     }
